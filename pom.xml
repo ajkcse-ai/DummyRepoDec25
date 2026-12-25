@@ -7,8 +7,6 @@
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
   </properties>
-  
-  <!-- This is test line added for comitt-->
 
   <dependencies>
     <dependency>
